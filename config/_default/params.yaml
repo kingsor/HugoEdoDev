@@ -1,0 +1,55 @@
+name: Edoardo Inamo
+author: Edoardo Inamo
+profilePicture: images/profile.jpg
+year: 2017
+avatar: images/profile.jpg
+avatarclass: circle
+background: ""
+banner: images/landscape.jpg
+favicon: favicons/
+DateForm: January 2, 2006
+localizedDates: true
+disableTitleCapitalization: true
+
+reversepagetitle: true
+doNotLoadAnimations: true
+# contentratio: 0.7
+disableThemeSwitcher: false
+disableArchiveTitleStyling: true
+displayMode: dark
+
+fullPostContent: false
+mainSections:
+  - posts
+
+showSubheader: true
+showServices: true
+showRecentWorks: true
+showDownloads: true
+showClients: true
+
+showFooterContact: true
+showFooterFollowMe: true
+showFooterTextWidget: true
+showFooterFormWidget: true
+
+profileMode:
+  enabled: true
+  imageUrl: images/profile.jpg
+  imageTitle: Edoardo's profile image
+  imageWidth: 250
+  imageHeight: 250
+
+socialIcons:
+  - name: linkedin
+    title: LinkedIn
+    url: https://www.linkedin.com/in/edoardo-inamo-2431168
+  - name: github
+    title: GitHub
+    url: https://github.com/kingsor
+  - name: bluesky
+    title: Bluesky
+    url: https://bsky.app/profile/edoardoinamo.bsky.social
+  - name: dev
+    title: DEV.to
+    url: https://dev.to/kingsor

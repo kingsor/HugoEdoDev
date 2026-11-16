@@ -1,0 +1,51 @@
+it:
+  weight: 1
+  locale: it
+  label: Ita
+  params:
+    pivaDesc: P.IVA
+    pivaNumber: IT10939260963
+    profileMode:
+      title: Edoardo Inamo
+      subtitle: Software Developer Product-Minded
+      description: Aiuto le aziende a creare prodotti digitali d’impatto e centrati sull’utente
+  menus:
+    main:
+      - name: Home
+        identifier: home
+        url: /it/
+        weight: 100
+      - name: Chi Sono
+        identifier: about
+        url: /it/about/
+        weight: 400
+      # - name: Servizi
+      #   identifier: services
+      #   url: /it/services/
+      #   weight: 500
+
+en:
+  weight: 2
+  locale: en
+  label: Eng
+  params:
+    pivaDesc: VATIN
+    pivaNumber: IT10939260963
+    profileMode:
+      title: Edoardo Inamo
+      subtitle: Product-Minded Software Developer
+      description: Helping companies build high-impact, user-centric digital products
+  menus:
+    main:
+      - name: Home
+        identifier: home
+        url: /en/
+        weight: 100
+      - name: About
+        identifier: about
+        url: /en/about/
+        weight: 400
+      # - name: Services
+      #   identifier: services
+      #   url: /en/services/
+      #   weight: 500

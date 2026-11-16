@@ -1,0 +1,5 @@
+# Syntax highlighting
+highlight:
+  noClasses: false
+  codeFences: true
+  guessSyntax: true

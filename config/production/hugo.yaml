@@ -1,0 +1,8 @@
+baseURL: https://edoardoinamo.dev/
+enableRobotsTXT: true
+
+minify:
+  minifyOutput: true
+
+params:
+  env: production
