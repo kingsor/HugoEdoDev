@@ -6,7 +6,11 @@ avatar: images/profile.jpg
 avatarclass: circle
 background: ""
 banner: images/landscape.jpg
-favicon: favicons/
+assets:
+  favicon: favicons/favicon.ico
+  favicon16x16: favicons/favicon-16x16.png
+  favicon32x32: favicons/favicon-32x32.png
+  apple_touch_icon: favicons/apple-touch-icon.png
 DateForm: January 2, 2006
 localizedDates: true
 disableTitleCapitalization: true
@@ -50,6 +54,3 @@ socialIcons:
   - name: bluesky
     title: Bluesky
     url: https://bsky.app/profile/edoardoinamo.bsky.social
-  - name: dev
-    title: DEV.to
-    url: https://dev.to/kingsor
