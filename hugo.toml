@@ -11,6 +11,9 @@ pygmentsCodefencesGuessSyntax = true
 
 pagination.pagerSize = 5
 
+[permalinks.page]
+    page = "/:contentbasename/"
+
 [params]
     name = "Edoardo Inamo"
     author = "Edoardo Inamo"
@@ -33,6 +36,7 @@ pagination.pagerSize = 5
     displayMode = "dark"
 
     fullPostContent = false
+    mainSections = ["posts"]
 
     showSubheader = true
     showServices = true
@@ -60,7 +64,6 @@ pagination.pagerSize = 5
     weight = 1
     languageCode = "it"
     languageName = "Ita"
-    contentDir = "content/italian"
 
 [languages.it.params]
     pivaDesc = "P.IVA"
@@ -93,7 +96,6 @@ pagination.pagerSize = 5
     weight = 2
     languageCode = "en"
     languageName = "Eng"
-    contentDir = "content/english"
     
 [languages.en.params]
     pivaDesc = "VATIN"
