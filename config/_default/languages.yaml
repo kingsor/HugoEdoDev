@@ -15,14 +15,34 @@ it:
         identifier: home
         url: /it/
         weight: 100
+      - name: Articoli
+        identifier: posts
+        url: /it/posts/
+        weight: 200
+      - name: Archivio
+        identifier: archives
+        url: /it/archives/
+        weight: 300
+      - name: Tag
+        identifier: tags
+        url: /it/tags/
+        weight: 400
+      - name: Categorie
+        identifier: categories
+        url: /it/categories/
+        weight: 500
+      - name: Cerca
+        identifier: search
+        url: /it/search/
+        weight: 600
       - name: Chi Sono
         identifier: about
         url: /it/about/
-        weight: 400
-      # - name: Servizi
-      #   identifier: services
-      #   url: /it/services/
-      #   weight: 500
+        weight: 700
+      - name: Servizi
+        identifier: services
+        url: /it/services/
+        weight: 800
 
 en:
   weight: 2
@@ -41,11 +61,31 @@ en:
         identifier: home
         url: /en/
         weight: 100
+      - name: Posts
+        identifier: posts
+        url: /en/posts/
+        weight: 200
+      - name: Archive
+        identifier: archives
+        url: /en/archives/
+        weight: 300
+      - name: Tags
+        identifier: tags
+        url: /en/tags/
+        weight: 400
+      - name: Categories
+        identifier: categories
+        url: /en/categories/
+        weight: 500
+      - name: Search
+        identifier: search
+        url: /en/search/
+        weight: 600
       - name: About
         identifier: about
         url: /en/about/
-        weight: 400
-      # - name: Services
-      #   identifier: services
-      #   url: /en/services/
-      #   weight: 500
+        weight: 700
+      - name: Services
+        identifier: services
+        url: /en/services/
+        weight: 800

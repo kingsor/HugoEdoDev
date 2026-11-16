@@ -16,3 +16,10 @@ taxonomies:
   category: categories
   series: series
   tag: tags
+
+# JSON index on home is required by the search page
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
