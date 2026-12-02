@@ -1,6 +1,7 @@
 ---
-title: A proposito di verità e convinzioni
-summary: Citazioni da Friedrich Nietzsche
+title: A proposito delle convinzioni
+summary: Citazione da Friedrich Nietzsche
+slug: about-convinctions
 date: "2019-11-23"
 categories:
 - manager
@@ -9,9 +10,9 @@ tags:
 - quote
 ---
 
-> A volte le persone non vogliono sentire la verità perché non vogliono che le loro illusioni vengano distrutte.
-
 > Le convinzioni sono nemiche della verità più pericolose delle bugie.
 
 **Friedrich Nietzsche**
 
+
+ooOOoo

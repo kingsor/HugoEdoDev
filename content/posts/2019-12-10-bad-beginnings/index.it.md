@@ -1,12 +1,12 @@
 ---
-title: Inizi Mediocri
+title: Inizi mediocri
 summary: Il coraggio della creazione è partire da inizi mediocri.
 date: "2019-12-10"
+slug: bad-beginnings
 categories:
 - manager
 tags:
 - note-to-self
-- execution
 - quote
 ---
 
@@ -26,3 +26,5 @@ basato su [Starting with failure is good for creativity, as long as you get star
 
 > Per avere successo nell'arte del nuovo, dobbiamo fallire liberamente e frequentemente. La tela vuota non deve restare vuota. Dobbiamo immergerci in essa.
 
+
+ooOOoo

@@ -2,6 +2,7 @@
 date: "2026-01-07"
 title: Propositi 2026
 summary: Spunti di riflessione per affrontare al meglio il nuovo anno.
+slug: 2026-resolutions
 categories:
 - developer
 - creator
@@ -27,7 +28,7 @@ Dalla [newsletter di Rame](https://mailchi.mp/rameplatform/11-ma-quanto-costa-da
 
 Dall'intervita a Debora Montoli, [Ce l'avete già un «digital garden»?](https://www.vanityfair.it/article/come-fare-digital-garden):
 
-> **Digital Garden**: immaginatevi uno spazio in cui ognuno può coltivare un proprio progetto come meglio crede, una pagina dove annotare idee e farle fiorire, come in un giardino appunto. Ma, proprio come in un giardino, bisogna averne cura. Giorno dopo giorno, con costanza e pazienza.
+> **Digital Garden**: immaginatevi uno spazio in cui ognuno può coltivare un proprio progetto come meglio crede, una pagina dove annotare idee e farle fiorire, come in un giardino appunto.
 
 > Ma, proprio come in un giardino, bisogna averne cura. Giorno dopo giorno, con costanza e pazienza.
 
@@ -47,3 +48,5 @@ Dalla [newsletter di James Clear del primo gennaio 2026](https://jamesclear.com/
 
 *Questo è un consiglio valido per capire quali sono le abitudini da consolidare o sulle quali lavorare e quali quelle da eliminare per poter raggiungere nuovi obiettivi.*
 
+
+ooOOoo
